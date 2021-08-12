@@ -1,5 +1,5 @@
-[generals.io](generals.io)
+[generals.io](https://generals.io)
 
-[florr.io](florr.io)
+[florr.io](https://florr.io)
 
-[slay.io](slay.io)
+[slay.io](https://slay.io)
