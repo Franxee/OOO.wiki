@@ -5,5 +5,3 @@ Some Webs:
 [CF](https://www.codeforces.com)
 
 [Atcoder](https://atcoder.jp)
-
-Questions
